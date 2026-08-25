@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anomalyroot"
+version = "0.1.0"
+description = "AnomalyRoot - Python project analyzer"
+requires-python = ">=3.10"
+
+[project.scripts]
+anr = "anomalyroot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
