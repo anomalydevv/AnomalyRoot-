@@ -18,8 +18,9 @@ It is designed to be easy to install, easy to use, and compatible with different
 
 ## Installation
 
-Clone the repository:
+### PyPI
+
+The easiest way to install AnomalyRoot is through PyPI:
 
 ```bash
-git clone https://github.com/anomalydevv/AnomalyRoot.git
-cd AnomalyRoot
+pip install anomalyroot==0.1.0
